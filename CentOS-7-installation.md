@@ -1,3 +1,1 @@
-###Installation for CentOS 7###
-
-Installation EPEL and RPM forge repositories
+###Installation EPEL and RPM forge repositories###
