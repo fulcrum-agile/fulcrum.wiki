@@ -6,3 +6,9 @@ Prepare environment and dependencies :
 yum install gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison iconv-devel mysql-devel postgresql-devel
 
 ```
+
+## 2. Deploy Ruby with RVM
+
+```
+ curl -sSL https://rvm.io/mpapis.asc | gpg --import -
+```
