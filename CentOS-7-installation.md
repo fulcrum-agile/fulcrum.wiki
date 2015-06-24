@@ -10,5 +10,6 @@ yum install gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel 
 ## 2. Deploy Ruby with RVM
 
 ```
- curl -sSL https://rvm.io/mpapis.asc | gpg --import -
+curl -sSL https://rvm.io/mpapis.asc | gpg --import -
+curl -L get.rvm.io | bash -s stable
 ```
