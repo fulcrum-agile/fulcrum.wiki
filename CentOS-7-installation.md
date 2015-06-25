@@ -30,3 +30,9 @@ Check and verify dependancies
 Checking requirements for centos.
 Requirements installation successful.
 ```
+
+Install Ruby
+
+```
+#rvm install 2.2.1
+```
