@@ -40,9 +40,9 @@ Install Ruby
 Setup default configuration
 
 ```
-# rvm use 2.2.2 --default
+# rvm use 2.2.1 --default
 
-Using /usr/local/rvm/gems/ruby-2.2.2
+Using /usr/local/rvm/gems/ruby-2.2.1
 ```
 
 
