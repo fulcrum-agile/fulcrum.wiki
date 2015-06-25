@@ -36,3 +36,11 @@ Install Ruby
 ```
 #rvm install 2.2.1
 ```
+
+Setup default configuration
+
+```
+# rvm use 2.2.2 --default
+
+Using /usr/local/rvm/gems/ruby-2.2.2
+```
