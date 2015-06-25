@@ -53,3 +53,9 @@ Check Ruby Version
 
 ruby 2.2.1p85 (2015-02-26 revision 49769) [x86_64-linux]
 ```
+
+## 3. Fulcrum Installation
+
+You can follow the github installation : 
+
+https://github.com/fulcrum-agile/fulcrum
