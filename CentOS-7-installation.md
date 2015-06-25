@@ -3,7 +3,7 @@
 Prepare environment and dependencies : 
 
 ```
-yum install gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison iconv-devel mysql-devel postgresql-devel
+#yum install gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel libffi-devel openssl-devel make bzip2 autoconf automake libtool bison iconv-devel mysql-devel postgresql-devel
 
 ```
 
@@ -12,18 +12,21 @@ yum install gcc-c++ patch readline readline-devel zlib zlib-devel libyaml-devel 
 RVM helps to deploy ruby without odd tricks
 
 ```
-curl -sSL https://rvm.io/mpapis.asc | gpg --import -
-curl -L get.rvm.io | bash -s stable
+#curl -sSL https://rvm.io/mpapis.asc | gpg --import -
+#curl -L get.rvm.io | bash -s stable
 ```
 
 Setup RVM environnement
 
 ```
-source ~/.profile
+#source ~/.profile
 ```
 
 Check and verify dependancies
 
 ```
-rvm requirements run
+#rvm requirements run
+
+Checking requirements for centos.
+Requirements installation successful.
 ```
