@@ -21,3 +21,9 @@ Setup RVM environnement
 ```
 source ~/.profile
 ```
+
+Check and verify dependancies
+
+```
+rvm requirements run
+```
