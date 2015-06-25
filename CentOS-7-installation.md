@@ -15,3 +15,9 @@ RVM helps to deploy ruby without odd tricks
 curl -sSL https://rvm.io/mpapis.asc | gpg --import -
 curl -L get.rvm.io | bash -s stable
 ```
+
+Setup RVM environnement
+
+```
+source ~/.profile
+```
